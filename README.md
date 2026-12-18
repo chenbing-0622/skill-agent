@@ -2,6 +2,8 @@
 
 一个简洁的 Next.js 演示：使用 OpenAI SDK 调用 DeepSeek，通过三个工具按需加载五个内置 Skill。
 
+版本变更见 [更新记录](CHANGELOG.md)。
+
 ## 启动
 
 需要 Node.js **20.9 或以上**。当前终端默认 Node 18，启动前请切换版本，例如 `nvm use 20.20.1`（本机已有该版本）。
