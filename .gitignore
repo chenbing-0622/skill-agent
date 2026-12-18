@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.idea/
+*.log
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.DS_Store
